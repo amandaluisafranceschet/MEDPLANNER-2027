@@ -1,6 +1,6 @@
 {
-  "name": "Med Planner",
-  "short_name": "Med Planner",
+  "name": "MEDPLANNER",
+  "short_name": "MEDPLANNER",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
@@ -18,5 +18,6 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "id": "./"
 }
